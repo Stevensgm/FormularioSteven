@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/formularioPI.css">
+</head>
+
+<body>
+    <div class="container">
+        <h2>Registre Producto Para El GYM</h2>
+
+        <form action="" method="get" class="form-container" id="productoForm">
+            <div class="form-group">
+                <label for="nombre"> Nombre del producto</label>
+                <input type="text" id="nombre" placeholder="ingrese el nombre" required minlength="3" maxlength="20">
+            </div>
+
+            <div class="form-group">
+                <label for="precio">Precio (cop):</label>
+                <input type="number" id="precio" placeholder="Ingrese el precio" required min="1" max="10000000000000">
+
+            </div>
+
+
+            <div class="form-group">
+                <label for="marca">Tipo de producto:</label>
+                <input type="text" id="marca" placeholder="ingrese tipo" required>
+            </div>
+
+            <div class="form-group"></div>
+            <label for="categorias">Categorias</label>
+            <select id="Categorias" required>
+                <option value="ropa">Suplemento de proteina</option>
+                <option value="hogar">Mancuerna</option>
+                <option value="hogar">Maquina de peso muerto</option>
+                <option value="hogar">Maquina de correr</option>
+                <option value="otros">Otros</option>
+            </select>
+
+
+            <div class="form-group full-width">
+                <label for="description">Descripcion</label>
+                <textarea id="description" placeholder="Ingrese la description" required></textarea>
+            </div>
+
+            <div class="form-group full-width">
+                <label for="imagen">Imagen del producto</label>
+                <input type="file" id="imagen" accept="image/*" required>
+                <img class="preview-img" id="previewImg" alt="Vista previa">
+
+            </div>
+            <div class="button-container">
+                <button id="btnAgregar" type="submit">Registrar producto</button>
+            </div>
+
+
+
+
+        </form>
+
+        <div class="logo-container">
+            <img src="img/oso log.png" alt="Logo del GYM" class="logo">
+
+
+        </div>
+
+        <script src="js/formularioPI.js"></script>
+
+
+
+
+</body>
+
+</html>
